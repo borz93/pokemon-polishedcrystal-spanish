@@ -55,8 +55,8 @@ Route32_MapScriptHeader:
 	object_event 15, 13, SPRITE_FAT_GUY, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, PAL_NPC_RED, OBJECTTYPE_SCRIPT, 0, Route32RoarTMGuyScript, -1
 	itemball_event  6, 32, REPEL, 1, EVENT_ROUTE_32_REPEL
 	cuttree_event 10, 19, EVENT_ROUTE_32_CUT_TREE
-	cuttree_event -1, 29, EVENT_MAGNET_TUNNEL_EAST_CUT_TREE
-	cuttree_event 19, 32, EVENT_CHERRYGROVE_BAY_CUT_TREE
+	cuttree_event -3, 29, EVENT_MAGNET_TUNNEL_EAST_CUT_TREE
+	cuttree_event 19, 32, EVENT_CHERRYGROVE_BAY_CUT_TREE_1
 
 	object_const_def
 	const ROUTE32_COOLTRAINER_M
@@ -122,8 +122,7 @@ Route32CooltrainerMTrigger:
 	opentext
 	writetext .AfterText1
 	promptbutton
-	verbosegiveitem MIRACLE_SEED
-	iffalse_endtext
+	verbosegiveitem MIRACLE_SEED, iffalse_endtext
 	setevent EVENT_GOT_MIRACLE_SEED_FROM_ROUTE_32_LEADER
 .GotMiracleSeed:
 	jumpthisopenedtext
@@ -286,9 +285,14 @@ Route32LyraIntroducesHiddenGrottoesMainScript:
 	opentext
 	writetext .GreetingText
 	promptbutton
+	checkevent EVENT_TOGEPI_HATCHED
+	iftruefwd .HatchedEgg
 	checkegg
 	iftruefwd .HaveEgg
 	writetext .NoEggText
+	sjumpfwd .Continue
+.HatchedEgg
+	writetext .HatchedEggText
 	sjumpfwd .Continue
 .HaveEgg
 	writetext .HaveEggText
@@ -306,32 +310,49 @@ Route32LyraIntroducesHiddenGrottoesMainScript:
 .GreetingText:
 	text "<PLAYER>!"
 	line "¡Hola!"
-	done
 
-.NoEggText:
-	text "El Prof. Elm dijo"
+	para "El Prof. Elm dijo"
 	line "que su ayudante"
 	cont "te traería un"
 	cont "Huevo."
-
-	para "Llévalo contigo."
-	line "Tengo curiosidad"
-
-	para "por saber qué"
-	line "#mon será!"
 	done
 
-.HaveEggText:
-	text "¡Qué bien! Llevas"
-	line "ese Huevo"
+.NoEggText:
+	text "Llévalo siempre"
+	line "contigo."
 
-	para "tal como pidió el"
-	line "Prof. Elm."
-
-	para "Tengo mucha"
+	para "¡Tengo mucha"
 	line "curiosidad por"
 	cont "saber qué #mon"
 	cont "será!"
+	done
+
+.HaveEggText:
+	text "¡Qué bien! Lo"
+	line "llevas contigo,"
+	cont "como él quería."
+
+	para "¡Tengo mucha"
+	line "curiosidad por"
+	cont "saber qué #mon"
+	cont "será!"
+	done
+
+.HatchedEggText:
+	text "…¿Qué? ¿Ya ha"
+	line "eclosionado?"
+
+	para "¡Madre mía! ¡Era"
+	line "un Togepi!"
+	cont "¡Son muy raros!"
+
+	para "Deberías"
+	line "enseñárselo al"
+	cont "Prof. Elm"
+
+	para "ahora que no"
+	line "estás lejos de"
+	cont "casa."
 	done
 
 .QuestionText:
@@ -745,8 +766,7 @@ FriedaScript:
 .MetFrieda:
 	writetext FriedaGivesGiftText
 	promptbutton
-	verbosegiveitem POISON_BARB
-	iffalse_endtext
+	verbosegiveitem POISON_BARB, iffalse_endtext
 	setevent EVENT_GOT_POISON_BARB_FROM_FRIEDA
 	jumpthisopenedtext
 

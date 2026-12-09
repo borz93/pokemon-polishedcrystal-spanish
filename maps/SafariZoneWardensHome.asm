@@ -25,6 +25,9 @@ WardensGranddaughter:
 	checkevent EVENT_TALKED_TO_WARDENS_GRANDDAUGHTER
 	iftruefwd .AlreadyMet
 	writetext WardensGranddaughterText1
+	yesorno
+	iffalse_jumpopenedtext WardensGranddaughterText2
+	writetext WardensGranddaughterText3
 	waitbutton
 	closetext
 	setevent EVENT_TALKED_TO_WARDENS_GRANDDAUGHTER
@@ -35,11 +38,14 @@ WardensGranddaughter:
 	text "Mucha gente se"
 	line "decepcionó"
 
-	para "cuando cerró la"
-	line "Zona Safari,"
+	para "cuando cerró el"
+	line "Juego Safari,"
 
-	para "pero el abuelo"
-	line "es tan tozudo…"
+	para "pero yo no lo"
+	line "echo de menos."
+
+	para "Solo echo de menos"
+	line "a mi abuelo…"
 	done
 
 WardensGranddaughterText1:
@@ -50,17 +56,49 @@ WardensGranddaughterText1:
 	para "Al menos lo"
 	line "era…"
 
-	para "Decidió irse de"
-	line "vacaciones y"
+	para "Si te cuento la"
+	line "historia, ¿me"
 
-	para "se fue solo al"
-	line "extranjero."
-
-	para "Dejó de dirigir"
-	line "la Zona Safari"
-	cont "así, sin más."
+	para "prometes no ir"
+	line "contándola por ahí?"
 	done
 
+WardensGranddaughterText2:
+	text "…Ya veo…"
+	done
+
+WardensGranddaughterText3:
+	text "Hace tres años se"
+	line "descubrió que"
+
+	para "dejaba al Team"
+	line "Rocket cazar"
+
+	para "#mon de la Zona"
+	line "Safari para"
+
+	para "venderlos en la"
+	line "Sala de Juegos."
+
+	para "Huyó al extranjero"
+	line "para evitar que"
+	cont "lo arrestaran."
+
+	para "…No es justo."
+
+	para "Dicen que el jefe"
+	line "de Silph estaba"
+
+	para "igual de metido"
+	line "con el Team Rocket,"
+
+	para "pero pagó obras"
+	line "benéficas para"
+
+	para "proteger #mon,"
+	line "y sigue en su"
+	cont "puesto."
+	done
 
 WardenPhotoText:
 	text "Es una foto de"

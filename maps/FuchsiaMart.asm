@@ -30,5 +30,11 @@ FuchsiaMartCooltrainerFText:
 	text "La nieta del"
 	line "Guardián de la"
 	cont "Zona Safari vive"
-	cont "en el pueblo."
+	cont "en su vieja casa."
+
+	para "Quizá ella sepa"
+	line "por qué se fue."
+
+	para "Yo solo he oído"
+	line "rumores vagos."
 	done

@@ -10,19 +10,23 @@ VermilionHouseFishingSpeechHouse_MapScriptHeader:
 	def_coord_events
 
 	def_bg_events
-	bg_event  5,  0, BGEVENT_JUMPTEXT, FishingDudesHousePhotoText
+	bg_event  5,  0, BGEVENT_JUMPTEXT, FishingGurusHousePhotoText
 
 	def_object_events
-	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, FishingDudeText, -1
+	object_event  2,  4, SPRITE_FISHING_GURU, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, PAL_NPC_GREEN, OBJECTTYPE_COMMAND, jumptextfaceplayer, FishingGuruText, -1
 
-FishingDudeText:
-	text "Soy el Pescador"
-	line "Mayor, líder de"
-	cont "los Hnos. Pesca."
+FishingGuruText:
+	text "Soy el Gurú de la"
+	line "Pesca, el mediano"
 
-	para "¿Conoces al Gurú"
-	line "de la Pesca en el"
-	cont "Lago de la Furia?"
+	para "de los tres"
+	line "Hnos. Pesca."
+
+	para "¿Conoces a mi"
+	line "amigo, el"
+
+	para "Pescador Mayor del"
+	line "Lago de la Furia?"
 
 	para "Sueña con ver el"
 	line "Magikarp más"
@@ -40,7 +44,7 @@ FishingDudeText:
 	cont "Magikarp soñado."
 	done
 
-FishingDudesHousePhotoText:
+FishingGurusHousePhotoText:
 	text "Es una foto de"
 	line "gente pescando…"
 

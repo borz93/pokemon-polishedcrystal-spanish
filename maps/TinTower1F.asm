@@ -17,7 +17,7 @@ TinTower1F_MapScriptHeader:
 	def_bg_events
 
 	def_object_events
-	pokemon_event  7,  9, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_BLUE, ClearText, EVENT_TIN_TOWER_1F_SUICUNE
+	pokemon_event  7,  9, SUICUNE, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_AZURE, ClearText, EVENT_TIN_TOWER_1F_SUICUNE
 	pokemon_event  5,  9, RAIKOU, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_BROWN, ClearText, EVENT_TIN_TOWER_1F_RAIKOU
 	pokemon_event 10,  9, ENTEI, SPRITEMOVEDATA_POKEMON, -1, PAL_MON_RED, ClearText, EVENT_TIN_TOWER_1F_ENTEI
 	object_event  6,  3, SPRITE_EUSINE, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, 0, OBJECTTYPE_SCRIPT, 0, TinTower1FEusineAfterHoOhScript, EVENT_TIN_TOWER_1F_EUSINE
@@ -42,6 +42,7 @@ TinTower1FSuicuneBattleScene:
 	end
 
 TinTower1FNPCsCallback:
+	special UpdateEusineVisibility
 	checkevent EVENT_GOT_RAINBOW_WING
 	iftruefwd .GotRainbowWing
 	checkevent EVENT_BEAT_ELITE_FOUR
@@ -51,10 +52,6 @@ TinTower1FNPCsCallback:
 	clearevent EVENT_TIN_TOWER_1F_WISE_TRIO_2
 	setevent EVENT_TIN_TOWER_1F_WISE_TRIO_1
 .GotRainbowWing:
-	checkevent EVENT_FOUGHT_HO_OH
-	iffalsefwd .Done
-	appear TINTOWER1F_EUSINE
-.Done:
 	endcallback
 
 .FaceBeasts:
@@ -140,7 +137,7 @@ TinTower1FSuicuneBattleScript:
 	setevent EVENT_SAW_SUICUNE_AT_CIANWOOD_CITY
 	setmapscene CIANWOOD_CITY, SCENE_CIANWOODCITY_NOOP
 	setscene SCENE_TINTOWER1F_NOOP
-	clearevent EVENT_EUSINES_HOUSE_EUSINE
+	special UpdateEusineVisibility
 	reloadmapafterbattle
 	special CheckBattleCaughtResult
 	iffalsefwd .nocatch
@@ -306,13 +303,18 @@ TinTower1FSage6Script:
 	done
 
 TinTower1FEusineAfterHoOhScript:
+	special UpdateEusineVisibility
+	ifnotequal EUSINE_FAREWELL_PENDING, .Gone
 	faceplayer
 	showtext TinTowerEusineHoOhText
+	setevent EVENT_EUSINE_HO_OH_FAREWELL
+	special UpdateEusineVisibility
 	readvar VAR_FACING
 	ifnotequal RIGHT, .PathClear
 	applymovement PLAYER, .PlayerStepsAsideMovement
 .PathClear:
 	applymovement TINTOWER1F_EUSINE, .EusineLeavesAfterHoOhMovement
+.Gone:
 	disappear TINTOWER1F_EUSINE
 	end
 

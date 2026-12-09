@@ -71,7 +71,7 @@ MrFujiScript:
 	iftrue_endtext
 	writetext MrFujiThanksForExorcisingText
 	promptbutton
-	verbosegiveitem MASTER_BALL
+	verbosegiveitem MASTER_BALL, iffalse_endtext
 	setevent EVENT_GOT_MASTER_BALL_FROM_MR_FUJI
 	endtext
 

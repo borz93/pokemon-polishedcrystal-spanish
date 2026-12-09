@@ -878,7 +878,7 @@ IsHurtText:
 	prompt
 
 IsTormentedText:
-	text "¡<USER>"
+	text "¡<TARGET>"
 	line "está atormentado!"
 	prompt
 

@@ -527,7 +527,7 @@ WillOWispDescription:
 	done
 
 ThunderWaveDescription:
-	db   "Paraliza al"
+	text "Paraliza al"
 	next "rival."
 	done
 

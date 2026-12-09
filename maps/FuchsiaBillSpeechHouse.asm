@@ -27,4 +27,13 @@ BillsBrothersHouseYoungsterText:
 	line "raros y lentos"
 	cont "en el Camino"
 	cont "Ciclista."
+
+	para "Parecen lava"
+	line "viviente."
+
+	para "Deben de venir de"
+	line "la erupción del"
+
+	para "volcán de"
+	line "Isla Canela."
 	done

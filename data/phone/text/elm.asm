@@ -126,15 +126,16 @@ ElmPhonePokerusText:
 	cont "a otros #mon"
 	cont "también."
 
-	para "No parece hacer"
-	line "nada, y"
-	cont "desaparece con"
-	cont "el tiempo."
+	para "Los infectados"
+	line "parecen esforzarse"
+	cont "más al entrenar."
 
-	para "Supongo que no"
-	line "hay de qué"
-	cont "preocuparse."
-	cont "¡Adiós!"
+	para "Por suerte, no es"
+	line "dañino."
+
+	para "Desaparece con el"
+	line "tiempo, así que"
+	cont "¡no te preocupes!"
 	done
 
 ElmPhoneDisasterText:

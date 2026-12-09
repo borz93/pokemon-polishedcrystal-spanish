@@ -36,7 +36,8 @@ HauntedRadioTower4FEmployeeScript:
 	opentext
 	writetext HauntedRadioTower4FFoundSpellTagText
 	promptbutton
-	verbosegiveitem SPELL_TAG
+	; Finish the cutscene even if the Bag cannot fit the Spell Tag.
+	verbosegiveitem_unsafe SPELL_TAG
 	endtext
 
 HauntedRadioTower4FDiaryPageScript:

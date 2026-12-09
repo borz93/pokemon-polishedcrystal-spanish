@@ -66,6 +66,6 @@ CeladonDeptStore1FDirectoryText:
 
 	para "5F: Farmacia"
 
-	para "6F: Terraza"
-	line "    Patio"
+	para "6F: Plaza"
+	line "    Terraza"
 	done

@@ -5,6 +5,7 @@ Route24_MapScriptHeader:
 
 	def_callbacks
 	callback MAPCALLBACK_TILES, Route24TileScript
+	callback MAPCALLBACK_CMDQUEUE, Route24SetUpPaletteSwap
 
 	def_warp_events
 
@@ -15,6 +16,8 @@ Route24_MapScriptHeader:
 	coord_event 22, 13, SCENE_ROUTE24_BRIDGE_OVERHEAD, Route24BridgeOverheadTrigger
 	coord_event 20, 13, SCENE_ROUTE24_BRIDGE_UNDERFOOT, Route24BridgeUnderfootTrigger
 	coord_event 21, 13, SCENE_ROUTE24_BRIDGE_UNDERFOOT, Route24BridgeUnderfootTrigger
+	coord_event 16, 37, SCENE_ROUTE24_BRIDGE_OVERHEAD, Route24BridgeOverheadTrigger
+	coord_event 17, 37, SCENE_ROUTE24_BRIDGE_OVERHEAD, Route24BridgeOverheadTrigger
 	coord_event 20, 37, SCENE_ROUTE24_BRIDGE_UNDERFOOT, Route24BridgeUnderfootTrigger
 	coord_event 21, 37, SCENE_ROUTE24_BRIDGE_UNDERFOOT, Route24BridgeUnderfootTrigger
 	coord_event 25, 11, SCENE_ROUTE24_BRIDGE_OVERHEAD, Route24BridgeOverheadTrigger
@@ -93,6 +96,14 @@ Route24_FinishBridge:
 	ld [wWalkingOnBridge], a
 	ld [wRoute24SceneID], a ; setscene a
 	jmp GenericFinishBridge
+
+Route24SetUpPaletteSwap:
+	usepaletteswap .PaletteSwap
+	endcallback
+
+.PaletteSwap:
+	paletteswap 0, 255, 0, 255, PAL_BG_YELLOW, PAL_BG_YELLOW, NuggetBridgePalettes
+	db -1 ; end
 
 TrainerGruntM31:
 	trainer GRUNTM, 31, EVENT_BEAT_ROCKET_GRUNTM_31, Route24RocketSeenText, Route24RocketBeatenText, 0, Route24RocketScript
