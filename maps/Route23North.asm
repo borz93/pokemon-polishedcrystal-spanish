@@ -69,7 +69,7 @@ Route23NorthHealOfficerScript:
 	para "cualquier cosa en"
 	line "la Calle Victoria."
 
-	para "¡Deja que te "
+	para "¡Deja que te"
 	line "anime!"
 	done
 

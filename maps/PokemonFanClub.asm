@@ -227,7 +227,7 @@ PokemonFanClubClefairyGuyTakeThisDollBackToGirlText:
 
 	para "Vale. ¿Podrías"
 	line "llevarle este"
-	cont "#Muñeco "
+	cont "#Muñeco"
 
 	para "de vuelta a esa"
 	line "pobre chica?"

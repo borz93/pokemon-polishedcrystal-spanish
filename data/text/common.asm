@@ -399,7 +399,7 @@ SECTION "_BidsFarewellToMonText", ROMX
 _BidsFarewellToMonText::
 	text_ram wOTTrademonSenderName
 	text " se despide"
-	line "de "
+	line "de"
 	done
 
 SECTION "_MonNameBidsFarewellText", ROMX
@@ -1832,7 +1832,7 @@ Text_GoForItPkmn::
 SECTION "Text_YourFoesWeakGetmPkmn", ROMX
 Text_YourFoesWeakGetmPkmn::
 	text "¡Tu enemigo está"
-	line "débil! ¡A por él, "
+	line "débil! ¡A por él,"
 	cont "@"
 	text_end
 
@@ -3767,7 +3767,7 @@ _SlotsPlayAgainText::
 SECTION "_SlotsLinedUpText", ROMX
 _SlotsLinedUpText::
 	text "alineados!"
-	line "¡Ganaste "
+	line "¡Ganaste"
 	cont ""
 	text_ram wStringBuffer2
 	text " monedas!"

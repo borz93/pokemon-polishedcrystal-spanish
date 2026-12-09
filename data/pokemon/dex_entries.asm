@@ -1442,7 +1442,7 @@ ArticunoPlainPokedexEntry::
 	text "#mon ave"
 	next "legendaria. Al"
 	next "volar por el"
-	page "cielo, enfría "
+	page "cielo, enfría"
 	next "el aire y hace"
 	next "que caiga nieve.@"
 

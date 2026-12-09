@@ -463,7 +463,7 @@ PokemonFanClubSignText:
 	text "Club de Fans"
 	line "#mon"
 
-	para "¡Todos los "
+	para "¡Todos los"
 	line "#Fans son"
 	cont "bienvenidos!"
 	done
