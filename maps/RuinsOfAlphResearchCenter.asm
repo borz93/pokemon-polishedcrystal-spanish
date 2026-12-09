@@ -300,17 +300,16 @@ RuinsOfAlphResearchCenterScientist4Script:
 	iffalse_jumptextfaceplayer .TooBusyText
 	jumpthistextfaceplayer
 
-	text "You're investigat-"
-	line "ing the Unown too?"
+	text "¿Tú también"
+	line "investigas a los"
+	cont "Unown?"
 
-	para "Maybe with your"
-	line "help, I'll have"
+	para "Quizá con tu ayuda"
+	line "tenga tiempo de"
 
-	para "time to finish my"
-	line "research on the"
-
-	para "#mon fossils"
-	line "around here."
+	para "acabar mi estudio"
+	line "sobre los fósiles"
+	cont "#mon de aquí."
 	done
 
 .CanResurrectFossils
@@ -334,43 +333,46 @@ RuinsOfAlphResearchCenterScientist4Script:
 	end
 
 .TooBusyText:
-	text "We sometimes find"
-	line "fossils in the"
+	text "A veces hallamos"
+	line "fósiles en las"
 
-	para "rocks that we"
-	line "excavate here."
+	para "rocas que"
+	line "excavamos aquí."
 
-	para "I'm eager to study"
-	line "them… but so far,"
+	para "Estoy deseando"
+	line "estudiarlos… pero"
 
-	para "understanding the"
-	line "ruins has kept me"
-	cont "too busy."
+	para "descifrar las"
+	line "ruinas me tiene"
+	cont "muy ocupado."
 	done
 
 .IntroText:
-	text "You're the kid who"
-	line "figured out the"
-	cont "Unown's secrets!"
+	text "¡Eres quien"
+	line "desveló los"
+	cont "secretos de los"
+	cont "Unown!"
 
-	para "Thanks to you,"
-	line "I've had time to"
+	para "Gracias a ti he"
+	line "tenido tiempo de"
 
-	para "study my passion"
-	line "of fossils."
+	para "estudiar lo que"
+	line "más me apasiona:"
+	cont "los fósiles."
 
-	para "I found a way to"
-	line "extract living"
-	cont "#mon from them!"
+	para "¡He descubierto"
+	line "cómo extraer"
+	cont "#mon vivos de"
+	cont "ellos!"
 	done
 
 .QuestionText:
-	text "If you find a"
-	line "fossil in some"
-	cont "rock, bring it"
+	text "Si encuentras un"
+	line "fósil en alguna"
+	cont "roca, tráemelo"
 
-	para "here and I'll re-"
-	line "vive it for you."
+	para "y lo resucitaré"
+	line "para ti."
 	done
 
 MapRuinsofAlphResearchCenterSignpost1Script:
@@ -538,11 +540,12 @@ RuinsOfAlphResearchCenterProfSilktreePhotoText:
 	done
 
 RuinsOfAlphResearchCenterFossilComputerText:
-	text "“Resurrecting"
-	line "the Past”…"
+	text "“Resucitar el"
+	line "pasado”…"
 
-	para "It's a paper on"
-	line "#mon fossils."
+	para "Es un artículo"
+	line "sobre fósiles"
+	cont "#mon."
 	done
 
 RuinsOfAlphResearchCenterAcademicBooksText:

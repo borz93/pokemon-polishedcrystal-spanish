@@ -90,89 +90,95 @@ TrainerBird_keeperSalim:
 	endifjustbattled
 	jumpthistextfaceplayer
 
-	text "Weather conditions"
-	line "can change the"
+	text "El tiempo puede"
+	line "cambiar todo el"
 
-	para "entire course of"
-	line "a battle."
+	para "rumbo de un"
+	line "combate."
 	done
 
 .SeenText:
-	text "My birds flew us"
-	line "here…"
+	text "Mis pájaros nos"
+	line "trajeron volando…"
 
-	para "…but in this sand-"
-	line "storm, we're stuck!"
+	para "…¡pero con esta"
+	line "tormenta de arena"
+	cont "no podemos salir!"
 	done
 
 .BeatenText:
-	text "I'll stick to clear"
-	line "skies from now on."
+	text "A partir de ahora,"
+	line "solo con cielos"
+	cont "despejados."
 	done
 
 GenericTrainerHikerMaynard:
 	generictrainer HIKER, MAYNARD, EVENT_BEAT_HIKER_MAYNARD, .SeenText, .BeatenText
 
-	text "Every neatly num-"
-	line "bered route got"
+	text "Toda ruta bien"
+	line "numerada empezó"
 
-	para "its start as un-"
-	line "tamed wilderness."
+	para "siendo tierra"
+	line "salvaje."
 	done
 
 .SeenText:
-	text "I'm taking the road"
-	line "less traveled by!"
+	text "¡Yo voy por el"
+	line "camino menos"
+	cont "transitado!"
 	done
 
 .BeatenText:
-	text "Defeat is a well-"
-	line "trodden path."
+	text "La derrota es un"
+	line "camino muy"
+	cont "transitado."
 	done
 
 GenericTrainerFisherCarlos:
 	generictrainer FISHER, CARLOS, EVENT_BEAT_FISHER_CARLOS, .SeenText, .BeatenText
 
-	text "I'm sure my catch"
-	line "will be powerful"
-	cont "once it's trained."
+	text "Seguro que mi"
+	line "captura será"
+	cont "fuerte cuando la"
+	cont "entrene."
 
-	para "It might even"
-	line "evolve!"
+	para "¡Hasta puede que"
+	line "evolucione!"
 	done
 
 .SeenText:
-	text "I trekked up here"
-	line "searching for a"
-	cont "new catch…"
+	text "Subí hasta aquí"
+	line "buscando una"
+	cont "nueva captura…"
 
-	para "And it paid off!"
+	para "¡Y mereció la"
+	line "pena!"
 	done
 
 .BeatenText:
-	text "My new catch was"
-	line "inexperienced…"
+	text "Mi nueva captura"
+	line "aún era novata…"
 	done
 
 GenericTrainerHikerElijah:
 	generictrainer HIKER, ELIJAH, EVENT_BEAT_HIKER_ELIJAH, .SeenText, .BeatenText
 
-	text "I didn't choose to"
-	line "be a Hiker."
+	text "Yo no elegí ser"
+	line "Montañero."
 
-	para "Being a Hiker"
-	line "chose me."
+	para "Ser Montañero me"
+	line "eligió a mí."
 	done
 
 .SeenText:
-	text "The mountains are"
-	line "calling, and I"
-	cont "must go!"
+	text "¡Las montañas me"
+	line "llaman y debo"
+	cont "acudir!"
 	done
 
 .BeatenText:
-	text "I won't bail just"
-	line "from this!"
+	text "¡No me voy a"
+	line "rendir por esto!"
 	done
 
 RuggedRoadSouthBlackBeltScript:
@@ -188,51 +194,55 @@ RuggedRoadSouthBlackBeltScript:
 	takeitem BRICK_PIECE
 	writetext .GaveBrickPieceText
 	waitbutton
-	verbosegiveitem PUNCHINGLOVE, iffalsefwd .NoRoomForPunchinGlove
+	verbosegiveitem PUNCHINGLOVE, iffalse .NoRoomForPunchinGlove
 	setevent EVENT_GOT_PUNCHINGLOVE_FROM_RUGGED_ROAD
 	jumpthisopenedtext
 
 .GotPunchinGloveText
-	text "With that Glove,"
-	line "your #mon will"
-	cont "punch even harder!"
+	text "¡Con ese Guante,"
+	line "tus #mon"
+	cont "pegarán aún más"
+	cont "fuerte!"
 	done
 
 .IntroText:
-	text "Hi-YAH!"
+	text "¡Hi-YAH!"
 
-	para "With my powerful"
-	line "punches, I can"
-	cont "smash these rocks!"
+	para "¡Con mis potentes"
+	line "puñetazos puedo"
+	cont "romper estas"
+	cont "rocas!"
 
-	para "Huh? Your #mon"
-	line "can too?"
+	para "¿Eh? ¿Tus #mon"
+	line "también?"
 
-	para "Prove it! Bring me"
-	line "a Brick Piece from"
-	cont "a broken rock!"
+	para "¡Demuéstralo!"
+	line "¡Tráeme un"
+	cont "Ladrillo de una"
+	cont "roca rota!"
 	done
 
 .RefusedText:
-	text "Hah! I knew it!"
+	text "¡Ja! ¡Lo sabía!"
 	done
 
 .NoBrickPieceText:
-	text "Hah! You don't"
-	line "have any!"
+	text "¡Ja! ¡No tienes"
+	line "ninguno!"
 	done
 
 .GaveBrickPieceText:
-	text "Huh! That's a real"
-	line "Brick Piece!"
+	text "¡Vaya! ¡Es un"
+	line "Ladrillo de"
+	cont "verdad!"
 
-	para "Your Pokemon must"
-	line "be seriously"
-	cont "tough. Like me!"
+	para "Tus #mon deben"
+	line "de ser muy duros."
+	cont "¡Como yo!"
 
-	para "Here--this padded"
-	line "Glove will help"
-	cont "them out!"
+	para "Toma, ¡este Guante"
+	line "acolchado les"
+	cont "vendrá bien!"
 	done
 
 .NoRoomForPunchinGlove:
@@ -240,19 +250,19 @@ RuggedRoadSouthBlackBeltScript:
 	giveitem_unsafe BRICK_PIECE
 	jumpthisopenedtext
 
-	text "Humph! You don't"
-	line "have room for it!"
+	text "¡Hmpf! ¡No tienes"
+	line "sitio para él!"
 	done
 
 RuggedRoadSouthCamperText:
-	text "Why did I think"
-	line "this would be a"
+	text "¿Por qué pensé que"
+	line "este sería un buen"
 
-	para "fun new place to"
-	line "camp out?"
+	para "sitio para ir de"
+	line "acampada?"
 
-	para "I can barely see"
-	line "the path!"
+	para "¡Apenas veo el"
+	line "camino!"
 	done
 
 RuggedRoadSouthAdvancedTipsSignText:

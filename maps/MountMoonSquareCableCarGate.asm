@@ -78,21 +78,23 @@ MountMoonSquareCableCarGateReceptionistScript:
 	end
 
 .ReadyToGoDownText:
-	text "The cable car is"
-	line "ready to go down."
+	text "El teleférico"
+	line "está listo para"
+	cont "bajar."
 
-	para "Would you like"
-	line "to be on it?"
+	para "¿Quieres subir"
+	line "a bordo?"
 	done
 
 .AnotherTimeText:
-	text "Please ride with"
-	line "us another time."
+	text "Vuelve a viajar"
+	line "con nosotros"
+	cont "otro día."
 	done
 
 .StepThisWayText:
-	text "Please step this"
-	line "way."
+	text "Por aquí, por"
+	line "favor."
 	done
 
 .ApproachCableCarMovement:
@@ -114,43 +116,44 @@ MountMoonSquareCableCarGateHikerScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "If your #mon's"
-	line "stats get dropped,"
+	text "Si bajan las"
+	line "características de"
+	cont "tu #mon,"
 
-	para "that Eject Pack"
-	line "will zip them back"
-	cont "out of the battle."
+	para "esa Mochila Escape"
+	line "lo sacará del"
+	cont "combate enseguida."
 	done
 
 .Text1:
-	text "The first time I"
-	line "climbed Mt.Moon,"
+	text "La primera vez que"
+	line "subí al Monte Moon"
 
-	para "there was nothing"
-	line "at the top but"
-	cont "pure mountain air."
+	para "arriba no había"
+	line "nada más que aire"
+	cont "puro de montaña."
 
-	para "Now the cable car"
-	line "zips me back down."
+	para "Ahora el"
+	line "teleférico me baja"
+	cont "en nada."
 
-	para "I won't be needing"
-	line "this Eject Pack"
-	cont "after all."
+	para "Al final no voy a"
+	line "necesitar esta"
+	cont "Mochila Escape."
 	done
 
 MountMoonSquareCableCarGateLadyText:
-	text "Thanks to the"
-	line "cable car, people"
+	text "Gracias al"
+	line "teleférico, gente"
 
-	para "like me can appre-"
-	line "ciate this lovely"
+	para "como yo, que nunca"
+	line "podría subir el"
 
-	para "square who could"
-	line "never have hiked"
+	para "Monte Moon a pie,"
+	line "puede disfrutar"
+	cont "de esta plaza."
 
-	para "up Mt.Moon on our"
-	line "own."
-
-	para "Isn't technology"
-	line "useful?"
+	para "¿A que la"
+	line "tecnología es"
+	cont "útil?"
 	done

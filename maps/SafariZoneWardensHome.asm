@@ -60,7 +60,8 @@ WardensGranddaughterText1:
 	line "historia, ¿me"
 
 	para "prometes no ir"
-	line "contándola por ahí?"
+	line "contándolo por"
+	cont "ahí?"
 	done
 
 WardensGranddaughterText2:
@@ -90,7 +91,8 @@ WardensGranddaughterText3:
 	line "de Silph estaba"
 
 	para "igual de metido"
-	line "con el Team Rocket,"
+	line "con el Team"
+	cont "Rocket,"
 
 	para "pero pagó obras"
 	line "benéficas para"

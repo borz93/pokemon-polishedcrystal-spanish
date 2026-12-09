@@ -63,6 +63,6 @@ Route5CleanseTagHouseTeacherText:
 	done
 
 Route5CleanseTagSpeechHouseRadioText:
-	text "The radio is only"
-	line "playing static."
+	text "La radio solo"
+	line "emite ruido."
 	done

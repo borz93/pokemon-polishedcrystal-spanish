@@ -42,15 +42,15 @@ FuchsiaAquarium1FRemoraidSign:
 	end
 
 .RemoraidText:
-	text "Name: Remoraid"
+	text "Nombre: Remoraid"
 
-	para "Using its dorsal"
-	line "fin as a suction"
-	cont "pad, it clings to"
+	para "Usa su aleta"
+	line "dorsal como"
+	cont "ventosa y se pega"
 
-	para "a Mantine's under-"
-	line "side to scavenge"
-	cont "for leftovers."
+	para "a la panza de un"
+	line "Mantine para comer"
+	cont "sus sobras."
 	done
 
 FuchsiaAquarium1FMantineSign:
@@ -65,14 +65,14 @@ FuchsiaAquarium1FMantineSign:
 	end
 
 .MantineText:
-	text "Name: Mantine"
+	text "Nombre: Mantine"
 
-	para "It may fly out of"
-	line "the water and over"
+	para "Si coge suficiente"
+	line "velocidad, puede"
 
-	para "the waves if it"
-	line "builds up enough"
-	cont "speed."
+	para "salir del agua y"
+	line "volar sobre las"
+	cont "olas."
 	done
 
 FuchsiaAquarium1FSquirtleOrSeelSign:
@@ -100,28 +100,29 @@ FuchsiaAquarium1FSquirtleOrSeelSign:
 	end
 
 .SquirtleText:
-	text "Name: Squirtle"
+	text "Nombre: Squirtle"
 
-	para "Its shell pattern"
-	line "resembles an old"
-	cont "coin, so one"
+	para "Su caparazón se"
+	line "parece a una"
+	cont "moneda antigua,"
 
-	para "region recently"
-	line "made commemorative"
+	para "así que una región"
+	line "acuñó hace poco"
 
-	para "¥100 coins featur-"
-	line "ing Squirtle."
+	para "monedas de ¥100"
+	line "conmemorativas"
+	cont "con Squirtle."
 	done
 
 .SeelText:
-	text "Name: Seel"
+	text "Nombre: Seel"
 
-	para "This #mon does"
-	line "not drink water--"
+	para "Este #mon no"
+	line "bebe agua."
 
-	para "it gets all its"
-	line "hydration from the"
-	cont "prey it eats."
+	para "Se hidrata solo"
+	line "con las presas"
+	cont "que come."
 	done
 
 FuchsiaAquarium1FShellderOrKrabbySign:
@@ -149,37 +150,37 @@ FuchsiaAquarium1FShellderOrKrabbySign:
 	end
 
 .ShellderText:
-	text "Name: Shellder"
+	text "Nombre: Shellder"
 
-	para "It changes shape"
-	line "drastically when"
+	para "Cambia mucho de"
+	line "forma al morder a"
 
-	para "it bites a Slow-"
-	line "poke to coevolve,"
+	para "un Slowpoke para"
+	line "coevolucionar,"
 
-	para "but this is not"
-	line "considered a"
-	cont "unique evolution."
+	para "pero no se"
+	line "considera una"
+	cont "evolución propia."
 	done
 
 .KrabbyText:
-	text "Name: Krabby"
+	text "Nombre: Krabby"
 
-	para "Fishers used to"
-	line "release Krabby"
+	para "Los pescadores"
+	line "soltaban a los"
+	cont "Krabby cuyo"
 
-	para "they caught with"
-	line "shells resembling"
-	cont "an angry samurai."
+	para "caparazón parecía"
+	line "un samurái"
+	cont "enfadado."
 
-	para "This may have re-"
-	line "sulted in more"
+	para "Por eso quizá hoy"
+	line "sobreviven más"
+	cont "Krabby con"
 
-	para "surviving Krabby"
-	line "today with shell"
-
-	para "patterns that look"
-	line "like human faces."
+	para "dibujos que"
+	line "parecen caras"
+	cont "humanas."
 	done
 
 FuchsiaAquarium1FStaryuSign:
@@ -194,24 +195,27 @@ FuchsiaAquarium1FStaryuSign:
 	end
 
 .StaryuText:
-	text "Name: Staryu"
+	text "Nombre: Staryu"
 
-	para "A popular science"
-	line "fiction show for"
+	para "Una famosa serie"
+	line "infantil de"
+	cont "ciencia ficción"
 
-	para "children features"
-	line "superheroes using"
+	para "tiene superhéroes"
+	line "con poderes"
 
-	para "powers based on"
-	line "Staryu's gem."
+	para "basados en la gema"
+	line "de Staryu."
 	done
 
 FuchsiaAquarium2FPosterText:
-	text "We rotate exhibits"
-	line "on weekends to"
+	text "Los fines de"
+	line "semana cambiamos"
+	cont "las exhibiciones"
 
-	para "keep the #mon"
-	line "from being bored."
+	para "para que los"
+	line "#mon no se"
+	cont "aburran."
 	done
 
 FuchsiaAquarium2FPokefanMScript:
@@ -226,48 +230,51 @@ FuchsiaAquarium2FPokefanMScript:
 	jumpthisopenedtext
 
 .Text2:
-	text "One time I hit a"
-	line "Chansey with a"
-	cont "rock, and it fled"
+	text "Una vez le di a un"
+	line "Chansey con una"
+	cont "piedra y huyó"
 
-	para "as fast as if it"
-	line "had been holding"
-	cont "an Eject Button."
+	para "tan rápido como si"
+	line "llevara un Botón"
+	cont "Escape."
 
-	para "Ah, the good old"
-	line "days…"
+	para "Ay, qué tiempos"
+	line "aquellos…"
 	done
 
 .Text1:
-	text "All these Pokemon"
-	line "behind glass, but"
+	text "¡Tantos #mon"
+	line "tras el cristal y"
 
-	para "I can't throw any-"
-	line "thing at them!"
+	para "no puedo tirarles"
+	line "nada!"
 
-	para "I miss tossing"
-	line "bait and rocks in"
-	cont "the Safari Game…"
+	para "Echo de menos"
+	line "lanzar cebo y"
+	cont "piedras en el"
+	cont "Juego Safari…"
 
-	para "Right up until"
-	line "they'd call time"
+	para "Hasta que por"
+	line "megafonía decían"
 
-	para "on the PA system"
-	line "and eject me."
+	para "que se acababa el"
+	line "tiempo y me"
+	cont "echaban."
 
-	para "Shucks, you may as"
-	line "well have this."
+	para "Bah, quédate tú"
+	line "con esto."
 	done
 
 FuchsiaAquarium2FPokefanFText:
-	text "The Warden's sudden"
-	line "departure was a"
+	text "Que el Guardián se"
+	line "fuera de repente"
 
-	para "blessing in dis-"
-	line "guise."
+	para "fue una bendición"
+	line "disfrazada."
 
-	para "Now we have this"
-	line "lovely aquarium!"
+	para "¡Ahora tenemos"
+	line "este precioso"
+	cont "acuario!"
 	done
 
 FuchsiaAquarium2FLassScript:
@@ -279,20 +286,21 @@ FuchsiaAquarium2FLassScript:
 	end
 
 .Text1:
-	text "Remoraid clings to"
-	line "Mantine and shares"
-	cont "in its prosperity…"
+	text "Remoraid se pega a"
+	line "Mantine y comparte"
+	cont "su fortuna…"
 
-	para "That's romantic,"
-	line "right?"
+	para "Es romántico,"
+	line "¿no?"
 	done
 
 .Text2:
-	text "I memorized lots"
-	line "of #dex facts"
+	text "¡Me aprendí un"
+	line "montón de datos"
+	cont "de la #dex"
 
-	para "to interest my"
-	line "date!"
+	para "para impresionar"
+	line "a mi cita!"
 	done
 
 FuchsiaAquarium2FBattleGirlScript:
@@ -302,15 +310,15 @@ FuchsiaAquarium2FBattleGirlScript:
 	end
 
 .Text:
-	text "This girl has been"
-	line "nerding out about"
+	text "Mi cita lleva una"
+	line "hora hablando sin"
 
-	para "water #mon for"
-	line "the past hour…"
+	para "parar de #mon"
+	line "de agua…"
 
-	para "You think for Val-"
-	line "entine's Day she'd"
+	para "¿Crees que en San"
+	line "Valentín querrá"
 
-	para "like fish instead"
-	line "of chocolate?"
+	para "pescado en vez de"
+	line "bombones?"
 	done

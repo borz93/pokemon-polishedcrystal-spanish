@@ -239,8 +239,8 @@ FastShipB1FJugglerFritzSeasickTrashScript:
 	dw EVENT_FAST_SHIP_PASSENGERS_FIRST_TRIP
 	jumpthistext
 
-	text "Yuck! Shouldn't"
-	line "have looked!"
+	text "¡Puaj! ¡No tenía"
+	line "que haber mirado!"
 	done
 
 FastShipB1FOnDutySailorRefusedText:

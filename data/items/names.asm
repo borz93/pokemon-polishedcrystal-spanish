@@ -183,7 +183,7 @@ endc
 	li "Sem. Milagro"
 	li "Imán"
 	li "Cuchara Tor"
-	li "Hielo Eterno"
+	li "Antiderretir"
 	li "Colm. Dragón"
 	li "Gafas Negras"
 	li "Pluma Hada"
@@ -221,7 +221,7 @@ endc
 	li "Globo Aéreo"
 	li "Tarjeta Roja"
 	li "Cinta Ligado"
-	li "Botón Salida"
+	li "Botón Escape"
 
 	li "Seguro Débil"
 	li "Chal. Asalto"

@@ -72,24 +72,25 @@ FuchsiaAquarium1FGoldeenOrQwilfishSign:
 	end
 
 .GoldeenText:
-	text "Name: Goldeen"
+	text "Nombre: Goldeen"
 
-	para "Known as the"
-	line "“Water Queen” for"
-	cont "its tail fin,"
+	para "Se la conoce como"
+	line "“Reina del Agua”"
+	cont "por su aleta,"
 
-	para "which billows like"
-	line "a ballroom dress."
+	para "que ondea como un"
+	line "vestido de baile."
 	done
 
 .QwilfishText:
-	text "Name: Qwilfish"
+	text "Nombre: Qwilfish"
 
-	para "It eats toxic min-"
-	line "erals to build up"
+	para "Come minerales"
+	line "tóxicos y acumula"
 
-	para "poison within its"
-	line "body for defense."
+	para "veneno en su"
+	line "cuerpo para"
+	cont "defenderse."
 	done
 
 FuchsiaAquarium1FMagikarpSign:
@@ -104,14 +105,15 @@ FuchsiaAquarium1FMagikarpSign:
 	end
 
 .MagikarpText:
-	text "Name: Magikarp"
+	text "Nombre: Magikarp"
 
-	para "Legend has it that"
-	line "a Magikarp which"
-	cont "climbs a waterfall"
+	para "Según la leyenda,"
+	line "el Magikarp que"
+	cont "remonta una"
+	cont "cascada"
 
-	para "will evolve into a"
-	line "powerful Gyarados."
+	para "evoluciona en un"
+	line "poderoso Gyarados."
 	done
 
 FuchsiaAquarium1FCorsolaSign:
@@ -126,16 +128,17 @@ FuchsiaAquarium1FCorsolaSign:
 	end
 
 .CorsolaText:
-	text "Name: Corsola"
+	text "Nombre: Corsola"
 
-	para "It continuously"
-	line "sheds and grows."
+	para "Se le caen ramas"
+	line "y le vuelven a"
+	cont "crecer sin parar."
 
-	para "The tip of its"
-	line "head is prized as"
+	para "La punta de su"
+	line "cabeza se valora"
 
-	para "a treasure for its"
-	line "beauty."
+	para "como un tesoro"
+	line "por su belleza."
 	done
 
 FuchsiaAquarium1FTentacoolOrHorseaSign:
@@ -163,22 +166,22 @@ FuchsiaAquarium1FTentacoolOrHorseaSign:
 	end
 
 .TentacoolText:
-	text "Name: Tentacool"
+	text "Nombre: Tentacool"
 
-	para "Its body is almost"
-	line "entirely water."
+	para "Su cuerpo es casi"
+	line "todo agua."
 
-	para "It shoots strange"
-	line "beams from its"
-	cont "crystal-like eyes."
+	para "Lanza extraños"
+	line "rayos desde sus"
+	cont "ojos de cristal."
 	done
 
 .HorseaText:
-	text "Name: Horsea"
+	text "Nombre: Horsea"
 
-	para "It makes its nest"
-	line "in the shade of"
-	cont "Corsola clusters."
+	para "Anida a la sombra"
+	line "de los grupos de"
+	cont "Corsola."
 	done
 
 FuchsiaAquarium1FChinchouSign:
@@ -193,105 +196,110 @@ FuchsiaAquarium1FChinchouSign:
 	end
 
 .ChinchouText:
-	text "Name: Chinchou"
+	text "Nombre: Chinchou"
 
-	para "It flashes lights"
-	line "on its antennae to"
+	para "Hace destellar"
+	line "sus antenas para"
 
-	para "communicate with"
-	line "other Chinchou."
+	para "comunicarse con"
+	line "otros Chinchou."
 	done
 
 FuchsiaAquarium1FLaprasStatueSignText:
-	text "Lapras were once"
-	line "near extinction"
-	cont "due to poaching."
+	text "Los Lapras casi se"
+	line "extinguieron por"
+	cont "la caza furtiva."
 
-	para "Thanks to captive"
-	line "breeding efforts"
-	cont "run by Silph Co."
+	para "Gracias a la cría"
+	line "en cautividad de"
+	cont "Silph S.A."
 
-	para "and new protective"
-	line "regulations, there"
+	para "y a las nuevas"
+	line "leyes de"
+	cont "protección,"
 
-	para "is now an over-"
-	line "abundance of them."
+	para "ahora hay"
+	line "demasiados."
 	done
 
 FuchsiaAquarium1FPoster1Text:
-	text "Please do not tap"
-	line "on the glass."
+	text "Por favor, no"
+	line "golpees el"
+	cont "cristal."
 	done
 
 FuchsiaAquarium1FPoster2Text:
-	text "Please do not"
-	line "throw anything"
-	cont "inside the tanks."
+	text "Por favor, no"
+	line "tires nada dentro"
+	cont "de los tanques."
 	done
 
 FuchsiaAquarium1FReceptionistText:
-	text "Welcome to"
-	line "Fuchsia Aquarium!"
+	text "¡Te damos la"
+	line "bienvenida al"
+	cont "Acuario de Fucsia!"
 
-	para "Our exhibits have"
-	line "been generously"
+	para "Nuestras"
+	line "exhibiciones se"
 
-	para "funded by Silph"
-	line "Co. donations."
+	para "financian gracias"
+	line "a las generosas"
+	cont "donaciones de"
+	cont "Silph S.A."
 	done
 
 FuchsiaAquarium1FOfficerText:
-	text "I went from wrang-"
-	line "ling #mon for"
-	cont "the Safari Game,"
+	text "Antes reunía a los"
+	line "#mon del Juego"
+	cont "Safari,"
 
-	para "to cleaning their"
-	line "tanks in here."
+	para "y ahora limpio"
+	line "sus tanques aquí."
 
-	para "At least this job"
-	line "has A/C!"
+	para "¡Al menos este"
+	line "trabajo tiene aire"
+	cont "acondicionado!"
 	done
 
 FuchsiaAquarium1FCuteGirlText:
-	text "There used to be"
-	line "an Octillery here,"
+	text "Antes había un"
+	line "Octillery aquí,"
 
-	para "but it kept get-"
-	line "thing out of its"
+	para "pero no paraba de"
+	line "salirse del tanque"
 
-	para "tank to tour the"
-	line "aquarium itself."
+	para "para recorrer el"
+	line "acuario él solo."
 	done
 
 FuchsiaAquarium1FSchoolboyText:
-	text "Scientists think"
-	line "that all life"
+	text "Los científicos"
+	line "creen que la vida"
 
-	para "began as microbes"
-	line "under the ocean."
+	para "empezó como"
+	line "microbios en el"
+	cont "fondo del océano."
 
-	para "It took billions"
-	line "of years to turn"
+	para "Tardó miles de"
+	line "millones de años"
 
-	para "into all these"
-	line "different species."
+	para "en convertirse en"
+	line "tantas especies."
 	done
 
 FuchsiaAquarium1FFisherText:
-	text "I can see #mon"
-	line "here that I've"
+	text "Aquí veo #mon"
+	line "que nunca he"
 
-	para "never been able"
-	line "to catch just by"
-	cont "fishing."
+	para "podido pescar con"
+	line "mi caña."
 	done
 
 FuchsiaAquarium1FAromaLadyText:
-	text "Don't the #mon"
-	line "just look like"
-	cont "living jewels?"
+	text "¿A que los #mon"
+	line "parecen joyas"
+	cont "vivientes?"
 
-	para "They even give"
-	line "off their own"
-	cont "sparkling light!"
+	para "¡Si hasta brillan"
+	line "con luz propia!"
 	done

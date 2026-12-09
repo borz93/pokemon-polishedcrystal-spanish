@@ -217,15 +217,15 @@ PewterCityYoungsterText1:
 	done
 
 PewterCityLadyText:
-	text "Pewter City stays"
-	line "cool since it"
+	text "En Ciudad Plateada"
+	line "hace fresco porque"
 
-	para "lies at the base"
-	line "of Mt.Moon."
+	para "está al pie del"
+	line "Monte Moon."
 	done
 
 PewterCityMeowthText:
-	text "Meowth: Miao!"
+	text "Meowth: ¡Miao!"
 	done
 
 PewterCitySignText:

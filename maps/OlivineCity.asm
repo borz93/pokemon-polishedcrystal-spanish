@@ -296,8 +296,8 @@ OlivineCitySailboatScript:
 	waitsfx
 	jumpthistext
 
-	text "It's a sailboat"
-	line "named Gravitas."
+	text "Es un velero"
+	line "llamado Gravitas."
 	done
 
 OlivineCityStandingYoungsterPokedexText:
